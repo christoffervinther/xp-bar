@@ -2,6 +2,8 @@
 
 RPG-style XP bars above the Claude Code prompt for the 5-hour and weekly usage limits.
 
+![XP bars for the 5-hour and weekly limits above the prompt](docs/screenshot.png)
+
 ## Install
 
 At the prompt of a Claude Code terminal session:
