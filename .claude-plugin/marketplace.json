@@ -1,0 +1,5 @@
+{
+  "name": "xp-bar",
+  "owner": { "name": "christoffervinther" },
+  "plugins": [{ "name": "xp-bar", "source": "./" }]
+}

@@ -1,0 +1,1 @@
+{ "name": "xp-bar", "version": "0.1.0", "description": "RPG-style XP bars above the prompt for the 5-hour and weekly usage limits", "types": "./types/index.d.ts" }
